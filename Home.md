@@ -5,7 +5,6 @@ The screenshots below depicts the ICP-1 successfully completed in-class. Three c
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Documenation/Commands.png)
 
 
-![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Documenation/Commands.png) 
+![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Documenation/HUE.png)
 
-
-https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Documenation/HUE.png
+![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Documenation/HUE%20-1.png)
