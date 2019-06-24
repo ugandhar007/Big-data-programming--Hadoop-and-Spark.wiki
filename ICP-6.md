@@ -31,10 +31,10 @@
 
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/ICP-6/9.PNG)
 
-Bonus :- 
+## Bonus :- 
 
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/ICP-6/Fuzzy.PNG)
 
-Proximity :-
+## Proximity :-
 
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/ICP-6/proximity.PNG)
