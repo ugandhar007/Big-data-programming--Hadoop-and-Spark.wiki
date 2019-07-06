@@ -7,4 +7,17 @@ The advantages of Spark over hadoop is Spark executes much faster by caching dat
 Create a Map-Reduce Program to perform Merge-Sort Algorithm in Spark.
 2.Breadth First SearchImplement Breadth First Search in Graph in Apache Spark
 
+# Approach
+# Input 
+![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%202%20ICP%20-1/module%202%20task%201%20input.PNG)
+
+![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%202%20ICP%20-1/module%202%20task%201%20code.PNG)
+
+![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%202%20ICP%20-1/moduel%202%20task%201%20output.PNG)
+
+![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%202%20ICP%20-1/task%202%20module%201%20input.PNG)
+
+![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%202%20ICP%20-1/module%202%20task%202%20code.PNG)
+
+![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%202%20ICP%20-1/module%202%20task2%20output.PNG)
 
