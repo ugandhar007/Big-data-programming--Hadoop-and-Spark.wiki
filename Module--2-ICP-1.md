@@ -8,8 +8,12 @@ Create a Map-Reduce Program to perform Merge-Sort Algorithm in Spark.
 2.Breadth First SearchImplement Breadth First Search in Graph in Apache Spark
 
 # Approach
-# Input 
+# input with words 
+
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%202%20ICP%20-1/module%202%20task%201%20input.PNG)
+
+The code snippet to perform the actions and transformations is seen below 
+
 
 
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%202%20ICP%20-1/module%202%20task%201%20code.PNG)
@@ -20,9 +24,16 @@ The following is the screenshot for the output
 
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%202%20ICP%20-1/moduel%202%20task%201%20output.PNG)
 
+Task 2:- This is to perform Secondary sorting
+# Our input Data
+ 
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%202%20ICP%20-1/task%202%20module%201%20input.PNG)
 
+# Code snippet :-
+
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%202%20ICP%20-1/module%202%20task%202%20code.PNG)
+
+# output:-
 
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%202%20ICP%20-1/module%202%20task2%20output.PNG)
 
