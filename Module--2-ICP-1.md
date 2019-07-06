@@ -11,7 +11,12 @@ Create a Map-Reduce Program to perform Merge-Sort Algorithm in Spark.
 # Input 
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%202%20ICP%20-1/module%202%20task%201%20input.PNG)
 
+
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%202%20ICP%20-1/module%202%20task%201%20code.PNG)
+
+In the above code, The text file containing words is taken as the input . Based on the given regular expression, Word wise count is made and is generated as an output.Now transformations are actions are done on the datasets . 
+
+The following is the screenshot for the output
 
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%202%20ICP%20-1/moduel%202%20task%201%20output.PNG)
 
