@@ -24,10 +24,13 @@ The following is the screenshot for the output
 
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%202%20ICP%20-1/moduel%202%20task%201%20output.PNG)
 
-Task 2:- This is to perform Secondary sorting
+# Task 2:- This is to perform Secondary sorting
+A secondary sort problem relates to sorting values associated with a key in the reduce phase. Sometimes, it is called value-to-key conversion. The secondary sorting technique will enable us to sort the values (in ascending or descending order) passed to each reducer.
 # Our input Data
  
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%202%20ICP%20-1/task%202%20module%201%20input.PNG)
+
+The input data is taken as the text file and it is splitted by lines and now applying the actions and transformations on the flatap
 
 # Code snippet :-
 
