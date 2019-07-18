@@ -4,12 +4,12 @@
 # Approach
 1.Download the 3 jar files that are given 
 
-Check weather the files are uploaded by using the following command 
+## Check weather the files are uploaded by using the following command 
 2.pyspark2 --packages  graphframes:graphframes:0.5.0-spark2.0-s_2.11
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%202%20ICP%20-5/spark%20version.PNG)
-Check the version for spark following command 
+## Check the version for spark following command 
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%202%20ICP%20-5/spark%20version%202.PNG)
-Next we have to update the build.sbt with the scala  version and dataframes 
+## Next we have to update the build.sbt with the scala  version and dataframes 
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%202%20ICP%20-5/build.sbt.PNG)
 
 Part : 1
@@ -37,9 +37,9 @@ OUTPUT:-
 For a directed graph and a vertex , the Out-Degree of refers to the number of arcs incident from. The In-Degree of refers to the number of arcs incident to . That is, the number of arcs directed towards the vertex 
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%202%20ICP%20-5/Vertix%20in%20degree%20and%20out%20degree.PNG)
 OUTPUT
-Indegree
+## Indegree
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%202%20ICP%20-5/indegree1.PNG)
-Out Degree
+## Out Degree
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%202%20ICP%20-5/outdegree.PNG)
 
 ## 6.Now we need to apply the motif finding 
