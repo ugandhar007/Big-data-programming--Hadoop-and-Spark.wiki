@@ -27,9 +27,10 @@ oUTPUT
 
 ## 4.Now vertices and edges are needed to be created and change the name columns: Output vertices and edges by using the following commands
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%202%20ICP%20-5/create%20vertices%20%2C%20edges%20and%20name%20colums.PNG)
-
-OUTPUT
+OUTPUT:-
+## Vertices
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%202%20ICP%20-5/OUTPUT2.PNG)
+## Edges
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%202%20ICP%20-5/output3.PNG)
 
 ## 5.The vertix indegree and out degree 
