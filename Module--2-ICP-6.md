@@ -1,5 +1,6 @@
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%20-2%20ICP%20-6/Create%20Graph%20Frames.PNG)
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%20-2%20ICP%20-6/trip.PNG)
+![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%20-2%20ICP%20-6/df.show()%202.PNG)
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%20-2%20ICP%20-6/Vertix.PNG)
 
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%20-2%20ICP%20-6/Edge.PNG)
