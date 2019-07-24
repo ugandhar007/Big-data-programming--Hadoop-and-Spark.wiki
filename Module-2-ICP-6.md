@@ -19,5 +19,9 @@
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%20-2%20ICP%20-6/ranks.vertices.show().PNG)
 ### Shortest path with respect to Landmarks
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%20-2%20ICP%20-6/results.show().PNG)
+### Bonus Questions
+
+### Label Propogation
+![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%20-2%20ICP%20-6/Labelpropogatio.PNG)
 ### BFS
 ![](https://github.com/ugandhar007/Big-data-programming--Hadoop-and-Spark/blob/master/Module%20-2%20ICP%20-6/filteredpaths.show().PNG)
